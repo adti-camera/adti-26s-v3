@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.log
+.env
+*.key
+*.p12
+internal-only/
+release-assets/
