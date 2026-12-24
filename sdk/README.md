@@ -1,5 +1,4 @@
 # ADTi USB camera SDK
-For the ZIP distribution, check **Releases → Assets** for `adti-26s-v3-usbcam-sdk-20251023.zip` and verify its SHA-256 checksum before extraction.
 
 Keep the directory structure intact after extraction. The package identifier 20251023 comes from the supplied SDK folder.
 

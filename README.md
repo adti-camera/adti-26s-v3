@@ -1,33 +1,64 @@
 # ADTi 26S V3 Mapping Camera
 
-The ADTi 26S V3 is a 26 MP APS-C camera for drone mapping. It supports external triggering and can write positioning data to photo EXIF metadata.
+The ADTi 26S V3 is a 26 MP APS-C mapping camera module for UAV surveying.
+It uses a Sony IMX571 back-illuminated sensor, a mechanical shutter and
+fixed-focus mapping lenses, and is designed for orthophoto mapping, oblique
+photography, LiDAR visible-light acquisition and gimbal payloads.
+
+The camera can be triggered by PWM, GPIO or MAVLink. Connected to a
+flight controller over the serial port, it receives time synchronization
+and position data and writes them into photo EXIF metadata in real time,
+so photos can be geotagged directly after flight.
 
 ## Highlights
 
-- **Image capture** — Sony IMX571 sensor, mechanical shutter and fixed-focus lens options.
-- **Flight controller integration** — Trigger photos via PWM, GPIO or MAVLink. Use Pixhawk positioning data for direct geotagging.
-- **Camera control** — Adjust capture settings in QGroundControl.
-- **Video output** — H.264 and HDMI output for monitoring.
+- **Imaging** — Sony IMX571 APS-C sensor, 26.1 MP, mechanical shutter
+  (rated for 500,000 actuations), JPEG stills and MP4 video.
+- **Lenses** — Non-interchangeable fixed-focus options at 16 mm, 25 mm
+  and 35 mm, f/5.6, low distortion, focus-free from survey distance to
+  infinity.
+- **Triggering** — PWM, GPIO and MAVLink trigger modes, switchable on
+  the camera; shutter button for bench testing.
+- **Geotagging** — Time synchronization and flight-controller position
+  written to EXIF in real time; PPK hot-shoe feedback output.
+- **Control** — Shutter speed and ISO adjustable from QGroundControl
+  over the MAVLink connection.
+- **Video and data** — H.264 network streaming and Micro HDMI output;
+  USB data sharing, dual data backup and customizable file names.
+- **Integration** — 12–24 V DC input, aluminum housing, 165 g with lens.
 
 ## Documentation
 
 | Task | Resource |
 | --- | --- |
-| Compare lens options and check power requirements | [Camera specifications](specifications/adti-26s-v3-specifications.md) |
-| Set up and operate the camera | [User manual v1.0 (PDF)](guides/adti-26s-v3-user-manual-v1.0.pdf) |
+| Compare lens options and check electrical data | [Camera specifications](specifications/adti-26s-v3-specifications.md) |
+| Install and operate the camera | [User manual v1.0 (PDF)](guides/adti-26s-v3-user-manual-v1.0.pdf) |
 | Check mounting dimensions and clearance | [Dimensional drawing (PDF)](hardware/adti-26s-v3-dimensions.pdf) |
-
-## First capture
-
-1. Check the camera model and lens against the specifications. Confirm mounting clearance with the dimensional drawing.
-2. Follow the user manual to connect power and configure the trigger method for your flight controller.
-3. Take a test photo on the ground. Confirm that the image is saved. If geotagging is enabled, compare the EXIF coordinates with the known test location.
+| Connect to ArduPilot / PX4 and set trigger parameters | [Flight controller connection guide](guides/flight-controller-connection.md) |
+| Set camera parameters and view video in QGroundControl | [QGroundControl guide](guides/qgroundcontrol.md) |
+| Configure trigger parameters in Mission Planner | [Mission Planner guide](guides/mission-planner.md) |
 
 ## Software and development
 
-- [Camera Assistant for Windows x64](software/README.md) — Identify the desktop package and its network configuration.
-- [USB camera SDK](sdk/README.md) — Review the source layout, build the examples and select a toolchain.
+- [Camera Assistant for Windows x64](software/README.md) — Desktop
+  software for camera connection, network configuration and parameter
+  adjustment.
+- [USB camera SDK](sdk/README.md) — Headers, platform libraries,
+  examples and toolchains for integrating the camera into your own
+  system.
 
-Check **Releases → Assets** for available packages. The repository source archive contains documentation only.
+Check **Releases → Assets** for available packages. The repository
+source archive contains documentation only.
+
+## First capture
+
+1. Check the camera model and lens against the specifications. Confirm
+   mounting clearance with the dimensional drawing.
+2. Connect power (12–24 V DC) and the trigger or serial cable for your
+   flight controller, following the
+   [connection guide](guides/flight-controller-connection.md).
+3. Take a test photo on the ground. Confirm that the image is saved to
+   the SD card. If geotagging is enabled, compare the EXIF coordinates
+   with the known test location.
 
 [Documentation history](CHANGELOG.md)
