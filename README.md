@@ -19,8 +19,9 @@ so photos can be geotagged directly after flight.
   infinity.
 - **Triggering** — PWM, GPIO and MAVLink trigger modes, switchable on
   the camera; shutter button for bench testing.
-- **Geotagging** — Time synchronization and flight-controller position
-  written to EXIF in real time; PPK hot-shoe feedback output.
+- **Geotagging** — Integrated POS/CTRL module: time synchronization and
+  flight-controller position written to EXIF in real time, no external
+  POS module required; PPK hot-shoe feedback output.
 - **Control** — Shutter speed and ISO adjustable from QGroundControl
   over the MAVLink connection.
 - **Video and data** — H.264 network streaming and Micro HDMI output;
@@ -50,6 +51,18 @@ so photos can be geotagged directly after flight.
 The SDK is included in this repository under `sdk/`. Check
 **Releases → Assets** for packaged downloads such as the Camera
 Assistant installer.
+
+## Power warning
+
+Power the camera from a clean 12–24 V DC supply. Never exceed 24 V.
+Avoid noisy, unregulated wall AC-DC adapters; use a low-noise supply
+or the aircraft power system.
+
+## Official quick start guide
+
+The product page with engineering drawings, wiring photos and setup
+screenshots is maintained on the ADTi website:
+[26S V3 Surveyor Lite Quick Start Guide](https://www.adti.camera/tools/docs/adti-cameras/adti-26mp-26s-v3-surveyor-lite-mapping-cameras-quick-start-guide)
 
 ## First capture
 

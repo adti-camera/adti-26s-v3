@@ -23,8 +23,10 @@ LED means GPIO mode. Set the switch to the method you wired. MAVLink
 mode needs no trigger pin connection; triggering and control both go
 through the serial port.
 
-Power the camera from 12–24 V DC. Do not power it from the flight
-controller's servo rail unless your power system is rated for it.
+Power the camera from a clean 12–24 V DC supply; never exceed 24 V
+and avoid noisy, unregulated wall AC-DC adapters. Do not power it
+from the flight controller's servo rail unless your power system is
+rated for it.
 
 ## ArduPilot
 

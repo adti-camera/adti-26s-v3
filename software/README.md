@@ -11,6 +11,10 @@ without a flight controller in between. This introduction is generic
 for ADTi camera models; check your model manual for model-specific
 settings.
 
+Current version: **1.0.1** (Windows 64-bit). It supports the 26S V3,
+26S V1, 45MAX V2 and 61MAX V2. It does not support the 26S V2 or
+45MAX V1.
+
 ## What it does
 
 - Detect ADTi cameras on the local network.
@@ -19,6 +23,9 @@ settings.
 - Adjust camera capture parameters from the desktop.
 - Verify the connection and configuration before flight or SDK
   integration.
+- View SD-card status, download images and format the card.
+- Check MAVLink/RTSP communication with a simulated serial link.
+- Update camera firmware and confirm the new version after rescan.
 
 ## Download
 
@@ -35,12 +42,16 @@ separately from the developer SDK.
 2. Extract to a dedicated folder. Keep `ADTi Camera Assistant.exe`,
    `sg_customization.ini` and `IP Config.png` together in the same
    folder.
-3. Connect the camera Ethernet port to the computer or local network
-   and power the camera (12–24 V DC). Put the computer on the same
-   subnet as the camera; the factory default camera IP is
-   `192.168.144.144` on current models.
-4. Start Camera Assistant and confirm it detects the intended camera
-   before changing any settings.
+3. Connect the camera to the computer with a USB 3.0 cable (not
+   included in the standard package) and insert a TF/SD card. Power
+   the camera from 12–24 V DC. If the software cannot connect, try
+   a USB hub between camera and computer.
+   For network configuration, connect the camera Ethernet port to
+   the local network and put the computer on the same subnet; the
+   factory default camera IP is `192.168.144.144` on current models.
+4. Start Camera Assistant, click **Connect**, and confirm it detects
+   the intended camera before changing any settings. After changing
+   parameters, click **Apply** to save them.
 5. Back up the existing configuration before making changes. After
    changing network settings, reconnect using the new address and
    confirm the camera is still reachable.
