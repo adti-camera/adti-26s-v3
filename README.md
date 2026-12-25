@@ -47,8 +47,9 @@ so photos can be geotagged directly after flight.
   examples and toolchains for integrating the camera into your own
   system.
 
-Check **Releases → Assets** for available packages. The repository
-source archive contains documentation only.
+The SDK is included in this repository under `sdk/`. Check
+**Releases → Assets** for packaged downloads such as the Camera
+Assistant installer.
 
 ## First capture
 
