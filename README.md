@@ -38,6 +38,7 @@ so photos can be geotagged directly after flight.
 | Connect to ArduPilot / PX4 and set trigger parameters | [Flight controller connection guide](guides/flight-controller-connection.md) |
 | Set camera parameters and view video in QGroundControl | [QGroundControl guide](guides/qgroundcontrol.md) |
 | Configure trigger parameters in Mission Planner | [Mission Planner guide](guides/mission-planner.md) |
+| Download firmware and flash / upgrade the camera | [Firmware](firmware/README.md) |
 
 ## Software and development
 
@@ -48,9 +49,11 @@ so photos can be geotagged directly after flight.
   examples and toolchains for integrating the camera into your own
   system.
 
-The SDK is included in this repository under `sdk/`. Check
-**Releases → Assets** for packaged downloads such as the Camera
-Assistant installer.
+The SDK is included in this repository under `sdk/`. Firmware downloads
+are published under **Releases**; see [Firmware](firmware/README.md) for
+flashing instructions and protocol notes. ADTi Camera Assistant is
+downloaded from the official ADTi website (see
+[Software](software/README.md)).
 
 ## Power warning
 
